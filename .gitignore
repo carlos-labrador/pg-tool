@@ -1,0 +1,71 @@
+# --- Postgres backups / archives (risky to commit) ---
+*.pgdump
+dump-*.sql
+*.dump
+*.backup
+*.bak
+# common archive formats (backups/exports)
+*.tar
+*.tar.*
+*.tgz
+*.gz
+*.zip
+*.7z
+# optional backup dirs
+/backups/
+/bk/
+/db-dumps/
+
+# --- Secrets & credentials ---
+.env
+.env.*
+*.env
+.envrc
+*.secret*
+secrets.*
+*.token
+
+# Allow safe templates
+!.env.example
+!.env.sample
+!.env.template
+
+# private keys / certs
+*.pem
+*.key
+*.crt
+*.p12
+id_rsa*
+id_ecdsa*
+id_ed25519*
+# cloud/config creds (just in case)
+.aws/
+.gcp/
+.azure/
+.kube/
+kubeconfig
+
+# --- Logs & temp files ---
+logs/
+*.log
+tmp/
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# --- Editor/OS junk ---
+.vscode/
+.idea/
+.history/
+*.code-workspace
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Build/output (if you add scripts or binaries later) ---
+dist/
+build/
+node_modules/
+coverage/
