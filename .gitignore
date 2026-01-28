@@ -1,6 +1,7 @@
-# --- Postgres backups / archives (risky to commit) ---
+# --- Database backups / archives (risky to commit) ---
 *.pgdump
 dump-*.sql
+backup_*.sql
 *.dump
 *.backup
 *.bak
@@ -15,6 +16,12 @@ dump-*.sql
 /backups/
 /bk/
 /db-dumps/
+# mysql.sh workspaces and shared backups
+/.workspaces/
+/.current_workspace
+/.backups/
+# pg.sh namespace backups
+/.backup/
 
 # --- Secrets & credentials ---
 .env
